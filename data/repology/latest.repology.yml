@@ -2,8 +2,8 @@
   srcname: lue
   binname: lue
   visiblename: lue
-  version: 0.5.0
-  origversion: 0.5.0-1
+  version: 0.6.0
+  origversion: 0.6.0-1
   status: newest
   summary: Terminal eBook reader with text-to-speech for EPUB, PDF, DOCX, HTML, RTF and Markdown
   maintainers:
@@ -37,7 +37,7 @@
   visiblename: lue
   version: 0.5.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal eBook Reader with Text-to-Speech
   maintainers:
     - yiyu@yiyuzhou.io
@@ -48,7 +48,7 @@
   visiblename: lue
   version: 0.5.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal eBook Reader with Text-to-Speech
   maintainers:
     - yiyu@yiyuzhou.io
