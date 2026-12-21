@@ -36,7 +36,7 @@ Total: **4,895** lines of code across **22** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 828 · **Forks**: 49 · **Open issues**: 34 · **Contributors**: 1
+- **Stars**: 829 · **Forks**: 48 · **Open issues**: 34 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -46,12 +46,20 @@ Total: **4,895** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 9 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/lue). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.5.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -62,4 +70,4 @@ Install metadata for lue lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:36:07Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:00:37Z._
