@@ -54,3 +54,15 @@
     - yiyu@yiyuzhou.io
   licenses:
     - GPL-3.0-or-later
+- repo: vaur
+  srcname: lue
+  binname: lue
+  visiblename: lue
+  version: 0.6.0
+  origversion: 0.6.0-1
+  status: newest
+  summary: Terminal eBook reader with text-to-speech for EPUB, PDF, DOCX, HTML, RTF and Markdown
+  maintainers:
+    - ahp@aur
+  licenses:
+    - GPL-3.0-only
