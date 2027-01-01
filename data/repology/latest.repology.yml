@@ -46,9 +46,9 @@
 - repo: nix_unstable
   srcname: lue
   visiblename: lue
-  version: 0.5.0
+  version: 0.6.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Terminal eBook Reader with Text-to-Speech
   maintainers:
     - yiyu@yiyuzhou.io
